@@ -3,7 +3,7 @@ U=os.environ["MAKEFUN_ENV_URL"]
 D=((),(0,1),(0,1,2,3),(2,3),(0,1,2,3));T={};K=[0]*128;n=0;B=20000;M=100000
 N=[tuple((e*4+f//2 if 0<=e<8 and 0<=f<8 else -1,g*4+h//2 if 0<=g<8 and 0<=h<8 else -1)for c,d in((1,-1),(1,1),(-1,-1),(-1,1))for e,f,g,h in[(q//4+c,(q%4)*2+q//4%2+d,q//4+2*c,(q%4)*2+q//4%2+2*d)])for q in range(32)]
 P=tuple(100+i//4*6+(0<i%4<3)*2 for i in range(32))
-O=tuple(170+(0<i%4<3)*2 for i in range(32))
+O=tuple(250+(0<i%4<3)*2 for i in range(32))
 S=["acegbdfh"[i%8]+str(i//4+1)for i in range(32)]
 class A(Exception):pass
 def J(b,q,p,s,t,c,o):

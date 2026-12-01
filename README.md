@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/rekki007/tiny-checkers-4kb/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/rekki007/tiny-checkers-4kb/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A checkers engine in 4,065 bytes of Python: alpha-beta + PVS, transposition table, killer moves, capture quiescence, fixed 20,000 nodes a move. Deterministic: no clock, no unseeded randomness.
+A checkers engine in 4,065 bytes of Python: alpha-beta + PVS, transposition table, killer moves, capture quiescence, fixed 20,000 nodes a move. Deterministic: no clock, no unseeded randomness. Local practice trial-0 (official env + scorer): Elo 1,070 (2 wins, 18 draws, 4 losses).
 
 ## Run it
 
